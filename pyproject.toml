@@ -1,0 +1,12 @@
+[project]
+name = "To-do-program"
+version = 0.1.0
+description = "A simple Python to-do program for the terminal"
+dependencies = []
+
+[build-system]
+requires = ["setuptools]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
